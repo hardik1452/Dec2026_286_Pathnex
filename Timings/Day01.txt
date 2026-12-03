@@ -1,2 +1,15 @@
 Day 01: Brief Introduction about the roadmap of devops
-Course Includes Git,
+Course Includes:
+Git
+Linux
+docker
+kubernetes
+ansible
+terraform
+helm chart
+data dog
+aws
+github
+actions
+ssl certificate
+security grioup
