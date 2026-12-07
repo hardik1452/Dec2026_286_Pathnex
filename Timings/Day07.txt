@@ -1,0 +1,11 @@
+Hi Everyone, 
+Today I have learned about the cloud computing services which are like how infrastructure things are managed and services are being offered.
+There are major:
+SAAS: Software as a Service where the Ready-to-software can used as a service where everything is managed by the service provider. For eg: GMAIL
+PAAS: Platform as a Service where the services can be used to manage and applications can be deployed. For eg: Vercel
+IAAS: Infrastructure as a service where if we want the control over the infrastructure and configuration.
+
+AWS Landing Zone provides a way to organize the multiple accounts within the origanization under secure and structured manner. 
+AWS regions and availabilty zones are the regions and infrastructure hosted at that regions respectively. 
+AWS Control Tower allows organization to set up their multiple account environment and monitor.
+SCPs: This allows to restict and control over the multple accounts and services across their organization.
