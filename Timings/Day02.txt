@@ -1,0 +1,6 @@
+Difference between UI and CLI
+How to connect EC2 using the terminal and pem file
+Commands like mkdir, cd, ls, pwd, dir
+Use \ for the space between the workds or for the continue break between name and files names.
+Create multiple folders and files using cli
+
