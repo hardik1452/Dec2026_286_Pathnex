@@ -1,0 +1,11 @@
+On the day 3 i have learnt about the linux commands such as cat, touch, i for insert mode
+w for saving the file, wq for save and quit the editor mode. dd for delete, vim for edit the file
+head and tail commnad to read the files from top and bottom with specific lines numbers
+find command to search file.
+File permission which like this -r--r--r--, where first - represents whether is it a file or directory
+chmod to change the permission of the file or directory.
+Permission value of read, write and execute
+Read = 4
+Write = 2
+Execute = 1
+umask command
