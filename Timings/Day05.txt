@@ -1,0 +1,3 @@
+Grep command, egrep command
+uname, change hostname and other git commands
+
