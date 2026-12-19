@@ -1,0 +1,2 @@
+Git commands 
+add, commit, push, pull, staged, restore, stash, reset, --soft, --hard, log, revert, conflict, merge, resolve conflict and merge, 
