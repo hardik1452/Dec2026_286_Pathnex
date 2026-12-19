@@ -1,0 +1,3 @@
+Docker, container, vm, hypervisior, virtualization
+What is docker file
+alpine, from, workdir, copy, run, cmd, entrypoint, expose. 
