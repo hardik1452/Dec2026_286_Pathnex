@@ -1,0 +1,9 @@
+sudo command, EC2 terminal password and user add
+get to know your ip address
+How to add a user using useradd, groupadd, 
+Change the permission of the user in /etc/ssh/ssh_config for password authentication
+Add password for the user using sudo command
+Check whether everything is right or not using 
+Sudo sshd -t
+Before starting app we have to check the status using sudo systemctl status sshd
+Who to check how many user is logged in 
