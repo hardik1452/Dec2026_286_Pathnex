@@ -1,0 +1,3 @@
+session manager, Route53 -> DNS
+route 53 records, cloudtrail
+a, aaaa, cname, soa in hosted names
