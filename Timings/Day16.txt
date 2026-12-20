@@ -1,0 +1,1 @@
+Learned about Helm architecture, Helm Charts, Repositories, Releases, Chart.yaml, values.yaml, templates, ConfigMaps and Secrets. Also understood practical Helm commands for installing, upgrading, managing and rolling back Kubernetes releases.
