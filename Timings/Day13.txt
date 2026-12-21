@@ -1,0 +1,2 @@
+How to setup the eks, configuration, cni, to get the namespace, kubens commands
+Nodegroup 
