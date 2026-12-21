@@ -1,0 +1,5 @@
+Today, I attended the third Kubernetes class, where we focused on automating AWS EKS cluster creation using Terraform and deploying stateful applications using Kubernetes.
+
+We used Terraform to create an EKS cluster along with its supporting resources, including VPC configurations, subnets, security groups, IAM roles, node groups and Kubernetes add-ons.
+
+we focused on Cluster Autoscaler. It helps automatically increase or decrease worker-node capacity based on scheduling requirements.
