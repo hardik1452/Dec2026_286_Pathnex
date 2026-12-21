@@ -1,0 +1,3 @@
+Kubernetes introduction, why it is needed, components, architechture
+api server(kube-apiserver), manager, kube-proxy, etdc, kublet, pods environment. etc
+
