@@ -1,0 +1,17 @@
+Today's DevOps session was focused on Terraform's advanced concepts and practical infrastructure management.
+
+Key learnings:
+
+- Terraform commands: init, plan, apply, destroy and validate.
+- Difference between `.terraform` directory and `.terraform.lock.hcl`.
+- Provider version constraints: `>`, `=` and `~>`.
+- Remote backend configuration using AWS S3.
+- State locking using `use_lockfile = true`.
+- Breaking stale locks using `terraform force-unlock`.
+- S3 versioning, delete markers and state file recovery.
+- Importing existing infrastructure into Terraform.
+- Preventing accidental resource destruction using `prevent_destroy`.
+- Creating reusable Terraform Modules.
+
+Also understood why remote state management and locking are important when multiple DevOps engineers work on the same infrastructure.
+
