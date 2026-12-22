@@ -1,0 +1,6 @@
+Helm chart, a package manager for managing kubernetes manifest files/ config files.
+Helm client, helm chart, helm repo, helm release
+How helm works
+ - Create a helm chart
+ - INstalling
+ - Upgrading
