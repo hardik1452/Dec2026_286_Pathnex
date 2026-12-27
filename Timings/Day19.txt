@@ -1,0 +1,1 @@
+ Terraform, state file, terraform refresh, provider, Modules, HCL, Terraform Registry, Terraform workflow, terraform directory, state management (state file), Terraform vs CloudFormation
